@@ -1,0 +1,38 @@
+{
+  "model_name": "Jev-CLP-2B-v1.0",
+  "files": {
+    "chat_template.jinja": {
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "bytes": 7755
+    },
+    "config.json": {
+      "sha256": "492a980076e2e5ab52063bbd89103687f5a47349bf21550d9e0873e8823b9d6e",
+      "bytes": 2776
+    },
+    "generation_config.json": {
+      "sha256": "731e41edbcd0336b21c36d03fdf6fc54977dfc28cd9396491999ca8ddb052c42",
+      "bytes": 116
+    },
+    "modeling_wemm_embedding.py": {
+      "sha256": "ac255e1fad459cc3e68891d6c3327f4486922aed02fb3c5c13fb53277ba8e94f",
+      "bytes": 1205
+    },
+    "model.safetensors": {
+      "sha256": "9eaef37a3962dd4de0f7d2c7e6ca2175d83ebc3dcc173b810b606f4a24eeedd6",
+      "bytes": 4426558864
+    },
+    "processor_config.json": {
+      "sha256": "8491710b5ac732c74396e8d52976833e2658753515421a9fd468cd7c32f7ccc7",
+      "bytes": 1190
+    },
+    "tokenizer.json": {
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "bytes": 19989325
+    },
+    "tokenizer_config.json": {
+      "sha256": "9bd126b5a9294c4579b87d1211db34f130ff6fe28ec39c736cc1fd43d184fae3",
+      "bytes": 1240
+    }
+  },
+  "stored_tensor_elements": 2213241664
+}

@@ -1,0 +1,15 @@
+{
+  "model_name": "Jev-CLP-2B-v1.0",
+  "rows": 12210,
+  "original_public_vision_index": 71.02553180761372,
+  "release_public_vision_index": 71.02553180761372,
+  "delta": 0.0,
+  "identical_choices": 12210,
+  "identical_probabilities": 12210,
+  "identical_payload_and_image_hashes": 12210,
+  "all_benchmark_metrics_identical": true,
+  "different_run_ids": [],
+  "max_input_tokens": 3397,
+  "truncation": false,
+  "note": "Raw prediction files are preserved; response model display names differ intentionally."
+}

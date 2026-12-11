@@ -1,0 +1,17 @@
+{
+  "group": "C",
+  "weights": {
+    "v8.31": 0.25,
+    "v8.5": 0.25,
+    "v8.9": 0.5
+  },
+  "source_sha256": {
+    "v8.31": "362466854c5e8e35dc9d7be67d3e8cee06b839bd32a1642c7ff3dd234fa8b8f6",
+    "v8.5": "c37ad8ede5d0a0ac9ce3aa78f950dedf02aba574e9cddfb68832f4b20707da8d",
+    "v8.9": "51cd14d2f211c53e0e9ceb2c2c815f614a751fb9f2b8e35bcf061112ad226f4e"
+  },
+  "tensor_count": 617,
+  "changed_tensors": 150,
+  "sha256": "9eaef37a3962dd4de0f7d2c7e6ca2175d83ebc3dcc173b810b606f4a24eeedd6",
+  "arithmetic": "FP32 sum in order v8.31,v8.5,v8.9; cast to original dtype; identical tensors preserved"
+}

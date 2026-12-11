@@ -1,0 +1,132 @@
+{
+  "edition": "0.3",
+  "public_vision_index": 71.02553180761372,
+  "complete": true,
+  "missing_rows": 0,
+  "benchmarks": {
+    "CV-Bench": {
+      "rows": 2038,
+      "answered": 2038,
+      "accuracy": 0.8567222767419038,
+      "chance": 0.39382564605822684,
+      "skill": 0.7636361183438339,
+      "skill_clipped": 0.7636361183438339,
+      "weight": 1.0
+    },
+    "BLINK": {
+      "rows": 961,
+      "answered": 961,
+      "accuracy": 0.882414151925078,
+      "chance": 0.3540582726326743,
+      "skill": 0.8179621425694723,
+      "skill_clipped": 0.8179621425694723,
+      "weight": 1.0
+    },
+    "RealWorldQA": {
+      "rows": 589,
+      "answered": 589,
+      "accuracy": 0.735144312393888,
+      "chance": 0.38808715336729116,
+      "skill": 0.5671676300578035,
+      "skill_clipped": 0.5671676300578035,
+      "weight": 1.0
+    },
+    "CharXiv": {
+      "rows": 532,
+      "answered": 532,
+      "accuracy": 0.7763157894736842,
+      "chance": 0.25,
+      "skill": 0.7017543859649122,
+      "skill_clipped": 0.7017543859649122,
+      "weight": 1.0
+    },
+    "InfographicVQA": {
+      "rows": 244,
+      "answered": 244,
+      "accuracy": 0.9262295081967213,
+      "chance": 0.25,
+      "skill": 0.9016393442622951,
+      "skill_clipped": 0.9016393442622951,
+      "weight": 1.0
+    },
+    "Mind2Web": {
+      "rows": 973,
+      "answered": 973,
+      "accuracy": 0.9075025693730729,
+      "chance": 0.25,
+      "skill": 0.8766700924974306,
+      "skill_clipped": 0.8766700924974306,
+      "weight": 1.0
+    },
+    "Winoground": {
+      "rows": 800,
+      "answered": 800,
+      "accuracy": 0.83875,
+      "chance": 0.5,
+      "skill": 0.6775,
+      "skill_clipped": 0.6775,
+      "weight": 1.0
+    },
+    "KIE (CORD+FUNSD)": {
+      "rows": 2465,
+      "answered": 2465,
+      "accuracy": 0.9586206896551724,
+      "chance": 0.39259634888438155,
+      "skill": 0.9318751043579897,
+      "skill_clipped": 0.9318751043579897,
+      "weight": 1.0
+    },
+    "Moderation (Hateful Memes)": {
+      "rows": 1213,
+      "answered": 1213,
+      "accuracy": 0.731244847485573,
+      "chance": 0.5,
+      "skill": 0.4624896949711459,
+      "skill_clipped": 0.4624896949711459,
+      "weight": 1.0
+    },
+    "R-Bench-M": {
+      "rows": 665,
+      "answered": 665,
+      "accuracy": 0.45263157894736844,
+      "chance": 0.16679197994987616,
+      "skill": 0.3430591066325764,
+      "skill_clipped": 0.3430591066325764,
+      "weight": 0.5
+    },
+    "MMMU-Pro vision": {
+      "rows": 1730,
+      "answered": 1730,
+      "accuracy": 0.31213872832369943,
+      "chance": 0.1281184053582874,
+      "skill": 0.21106113960466238,
+      "skill_clipped": 0.21106113960466238,
+      "weight": 0.25
+    }
+  },
+  "full_index": "0.5 x public + 0.5 x private; the private part is run by the maintainers and reported as an aggregate",
+  "score_scope": "public_vision_11_benchmarks",
+  "score_label": "Public Vision (all 11 benchmarks)",
+  "excluded_benchmarks": [],
+  "included_benchmarks": [
+    "CV-Bench",
+    "BLINK",
+    "RealWorldQA",
+    "CharXiv",
+    "InfographicVQA",
+    "Mind2Web",
+    "Winoground",
+    "KIE (CORD+FUNSD)",
+    "Moderation (Hateful Memes)",
+    "R-Bench-M",
+    "MMMU-Pro vision"
+  ],
+  "total_rows": 12210,
+  "total_weight": 9.75,
+  "official_public_complete": true,
+  "run_status_counts": {
+    "ok": 12210
+  },
+  "selected_rows": 12210,
+  "evaluation_method": "Contextual candidate/decide readout matching v7 training prompts in the JEV framework; see run-config.json and shard environment.json"
+}
